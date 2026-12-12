@@ -1,0 +1,23 @@
+Package: breastCancerPredictor
+Type: Package
+Title: What the Package Does (Title Case)
+Version: 0.1.0
+Authors@R: c(
+    person("Xi", "Yang",
+           email = "Xi.Yang24@student.xjtlu.edu.cn",
+           role = "aut","cre")
+    person("Zixiao", "Feng",
+           email = "Zixiao.Feng24@student.xjtlu.edu.cn",
+           role = c("aut")),
+    person("Yuhan", "Zhou",
+           email = "Yuhan.Zhou24@student.xjtlu.edu.cn",
+           role = "aut"),
+
+  )
+Description: More about what it does (maybe more than one line).
+    Continuation lines should be indented.
+License: MIT + file LICENSE
+Encoding: UTF-8
+LazyData: true
+Imports: ranger
+Config/roxygen2/version: 8.1.2

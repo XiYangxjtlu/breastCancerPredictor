@@ -1,0 +1,2 @@
+export(predict_cancer)
+import(ranger)
