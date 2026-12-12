@@ -87,3 +87,24 @@ more to the model’s predictive performance.
 <img src="figures/03_importance.png" alt="Feature Importance" />
 <figcaption aria-hidden="true">Feature Importance</figcaption>
 </figure>
+
+### SHAP Summary Plot
+
+The SHAP summary plot illustrates how individual features contribute to
+the model’s predictions. It shows the distribution and direction of
+feature effects across the samples.
+
+<figure>
+<img src="figures/05_SHAP_summary.png" alt="SHAP Summary Plot" />
+<figcaption aria-hidden="true">SHAP Summary Plot</figcaption>
+</figure>
+
+### SHAP Global Importance
+
+The SHAP global importance plot summarizes the overall contribution of
+features to the model predictions.
+
+<figure>
+<img src="figures/06_SHAP_global.png" alt="SHAP Global Importance" />
+<figcaption aria-hidden="true">SHAP Global Importance</figcaption>
+</figure>

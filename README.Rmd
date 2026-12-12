@@ -68,3 +68,15 @@ These results indicate that the model showed strong classification and discrimin
 The following plot shows the permutation importance of the features used by the random forest model. Features with higher importance contribute more to the model's predictive performance.
 
 ![Feature Importance](figures/03_importance.png)
+
+### SHAP Summary Plot
+
+The SHAP summary plot illustrates how individual features contribute to the model's predictions. It shows the distribution and direction of feature effects across the samples.
+
+![SHAP Summary Plot](figures/05_SHAP_summary.png)
+
+### SHAP Global Importance
+
+The SHAP global importance plot summarizes the overall contribution of features to the model predictions.
+
+![SHAP Global Importance](figures/06_SHAP_global.png)
