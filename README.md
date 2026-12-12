@@ -76,3 +76,14 @@ appropriate caution.
 <img src="figures/02_PR.png" alt="Precision-Recall Curve" />
 <figcaption aria-hidden="true">Precision-Recall Curve</figcaption>
 </figure>
+
+### Feature Importance
+
+The following plot shows the permutation importance of the features used
+by the random forest model. Features with higher importance contribute
+more to the model’s predictive performance.
+
+<figure>
+<img src="figures/03_importance.png" alt="Feature Importance" />
+<figcaption aria-hidden="true">Feature Importance</figcaption>
+</figure>

@@ -62,3 +62,9 @@ These results indicate that the model showed strong classification and discrimin
 ### Precision-Recall Curve
 
 ![Precision-Recall Curve](figures/02_PR.png)
+
+### Feature Importance
+
+The following plot shows the permutation importance of the features used by the random forest model. Features with higher importance contribute more to the model's predictive performance.
+
+![Feature Importance](figures/03_importance.png)
