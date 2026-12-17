@@ -22,6 +22,48 @@ install.packages("remotes")
 remotes::install_github("XiYangxjtlu/breastCancerPredictor")
 ```
 
+### Alternative Installation (If SSL Error Occurs)
+
+Make sure the required dependency `ranger` is installed before installing the package:
+
+```{r eval=FALSE}
+install.packages("ranger")
+```
+
+If `remotes::install_github()` fails due to an SSL certificate error, you can download the source package directly from GitHub and install it locally:
+
+```{r eval=FALSE}
+pkg_file <- tempfile(fileext = ".tar.gz")
+
+download.file(
+  "https://api.github.com/repos/XiYangxjtlu/breastCancerPredictor/tarball",
+  destfile = pkg_file,
+  method = "libcurl"
+)
+
+install.packages(
+  pkg_file,
+  repos = NULL,
+  type = "source"
+)
+```
+
+
+After installation, load the package and test the prediction function:
+
+```{r eval=FALSE}
+library(breastCancerPredictor)
+
+example_file <- system.file(
+  "extdata", "example_input.csv",
+  package = "breastCancerPredictor"
+)
+
+example_data <- read.csv(example_file)
+predict_cancer(example_data)
+```
+
+
 ## Usage
 
 Load the package and prepare a data frame containing the required diagnostic features.
